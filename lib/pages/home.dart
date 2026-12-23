@@ -4,12 +4,26 @@ import 'package:ludo/components/appbtn.dart';
 import 'package:ludo/pages/createroom.dart';
 import 'package:ludo/pages/joinroom.dart';
 import 'package:ludo/pages/settings.dart';
+import 'package:ludo/preference.dart';
 
 import '../import.dart';
 
-class Home extends StatelessWidget {
+class Home extends StatefulWidget {
   const Home({super.key});
 
+  @override
+  State<Home> createState() => _HomeState();
+}
+void get(){
+   SharedPreference().save();
+}
+class _HomeState extends State<Home> {
+  @override
+  void initState() {
+    // TODO: implement initState
+    super.initState();
+
+  }
   @override
   Widget build(BuildContext context) {
     return Scaffold(

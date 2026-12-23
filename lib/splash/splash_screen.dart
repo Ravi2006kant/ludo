@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ludo/auth/login_screen.dart';
+import 'package:ludo/preference.dart';
 
 import '../pages/home.dart';
 
@@ -18,12 +19,18 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void splash() async {
-    Future.delayed(const Duration(milliseconds: 2000), () {
+    Future.delayed(const Duration(milliseconds: 2000), () async {
       if (!mounted) return;
+
+      final islogined = await SharedPreference().loginget();
 
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => LoginScreen()),
+        MaterialPageRoute(
+          builder: (context) {
+            return islogined ? Home() : LoginScreen();
+          },
+        ),
       );
     });
   }
