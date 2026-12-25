@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:ludo/auth/register_screen.dart';
-import 'package:ludo/pages/home.dart';
+import 'package:ludo/gamescreen/dicesection/DiceWidget/dice_face.dart';
+import 'package:ludo/gamescreen/ludo_board/boardPainter/board.dart';
+import 'package:ludo/provider/provider.dart';
 import 'package:ludo/splash/splash_screen.dart';
 
 class App extends StatelessWidget {
@@ -11,7 +12,7 @@ class App extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: "Ludo",
-      home: SplashScreen(),
+      home: Board(),
     );
   }
 }

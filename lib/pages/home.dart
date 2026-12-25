@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:ludo/components/appbtn.dart';
 import 'package:ludo/pages/createroom.dart';
@@ -53,11 +52,11 @@ class _HomeState extends State<Home> {
               ico: Icons.add,
               txt: "Create Room",
               onpre: () async{
-
-                final roomCode = await Supabase.instance.client
-                    .rpc('create_game_room');
-
-                print('Room Code: $roomCode');
+                //
+                // final roomCode = await Supabase.instance.client
+                //     .rpc('create_game_room');
+                //
+                // print('Room Code: $roomCode');
 
                 Navigator.push(
                   context,
