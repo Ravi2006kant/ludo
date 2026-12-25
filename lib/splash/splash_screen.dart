@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ludo/auth/login_screen.dart';
-import 'package:ludo/preference.dart';
+import 'package:ludo/sharedPreference/preference.dart';
 
 import '../pages/home.dart';
 

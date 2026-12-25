@@ -3,7 +3,7 @@ import 'package:ludo/components/appbtn.dart';
 import 'package:ludo/pages/createroom.dart';
 import 'package:ludo/pages/joinroom.dart';
 import 'package:ludo/pages/settings.dart';
-import 'package:ludo/preference.dart';
+import 'package:ludo/sharedPreference/preference.dart';
 
 import '../import.dart';
 

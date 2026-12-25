@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:ludo/auth/register_screen.dart';
 import 'package:ludo/pages/home.dart';
-import 'package:ludo/preference.dart';
+import 'package:ludo/sharedPreference/preference.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 class LoginScreen extends StatefulWidget {
